@@ -1,7 +1,7 @@
 {
 	"name": "@firefoxic/release-it",
 	"description": "Bump, publish and release new version for npm package using pnpm",
-	"version": "7.0.1",
+	"version": "8.0.0",
 	"license": "MIT",
 	"os": [
 		"linux"

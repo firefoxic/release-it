@@ -1,6 +1,6 @@
 [package]
 name = "release-it"
-version = "7.0.1"
+version = "8.0.0"
 edition = "2024"
 description = "Bump, stage, and release npm packages using pnpm"
 license = "MIT"

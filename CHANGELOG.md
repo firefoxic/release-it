@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and 
 
 ## [Unreleased]
 
+## [8.0.0] — 2026–12–02
+
 ### Changed
 
 - The project has been rewritten in Rust and is now distributed as a Linux x86_64 (glibc) executable instead of a Bash script. The `release-it` command and its release behavior are otherwise unchanged.
@@ -188,7 +190,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and 
 
 - The basic functionality of the `update-changelog` CLI utility.
 
-[Unreleased]: https://github.com/firefoxic/release-it/compare/v7.0.1...HEAD
+[Unreleased]: https://github.com/firefoxic/release-it/compare/v8.0.0...HEAD
+[8.0.0]: https://github.com/firefoxic/release-it/compare/v7.0.1...v8.0.0
 [7.0.1]: https://github.com/firefoxic/release-it/compare/v7.0.0...v7.0.1
 [7.0.0]: https://github.com/firefoxic/release-it/compare/v6.1.1...v7.0.0
 [6.1.1]: https://github.com/firefoxic/release-it/compare/v6.1.0...v6.1.1
