@@ -7,6 +7,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and 
 
 ## [Unreleased]
 
+### Changed
+
+- The project has been rewritten in Rust and is now distributed as a Linux x86_64 (glibc) executable instead of a Bash script. The `release-it` command and its release behavior are otherwise unchanged.
+
+### Added
+
+- A release now keeps the `version` field of a package's `Cargo.toml` in sync with `package.json` when that version is a literal string. An inherited version (`version.workspace = true`) is left untouched.
+
+### Fixed
+
+- Switching a prerelease to another track (for example, from alpha to beta) now keeps the pending release's core version instead of bumping it: `1.2.0-alpha.0` becomes `1.2.0-beta.0`, not `1.2.1-beta.0`. The previous behavior was incorrect.
+
 ## [7.0.1] — 2026–11–06
 
 ### Fixed

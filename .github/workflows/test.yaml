@@ -26,4 +26,4 @@ jobs:
       - uses: pnpm/setup@v3
         with:
           cache: true
-      - run: pnpm test
+      - run: pnpm just verify

@@ -1,4 +1,7 @@
 gitChecks: false
 
+cargo:
+  enabled: true
+
 registries:
   default: https://registry.npmjs.org/ # Required for trusted publishing

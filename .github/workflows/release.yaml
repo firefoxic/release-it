@@ -18,7 +18,6 @@ jobs:
         with:
           fetch-depth: 0
       - uses: pnpm/setup@v3
-      - run: pnpm test
-      - run: ./release-it.sh # Instead, run `pnx @firefoxic/release-it` in your action
+      - run: pnpm just release # Consumers run `pnx @firefoxic/release-it`
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # Required for github releases

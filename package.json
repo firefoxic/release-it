@@ -3,6 +3,12 @@
 	"description": "Bump, publish and release new version for npm package using pnpm",
 	"version": "7.0.1",
 	"license": "MIT",
+	"os": [
+		"linux"
+	],
+	"cpu": [
+		"x64"
+	],
 	"author": {
 		"name": "Sergey Artemov",
 		"email": "firefoxic.dev@gmail.com"
@@ -16,12 +22,17 @@
 		"url": "git+https://github.com/firefoxic/release-it.git"
 	},
 	"exports": null,
-	"files": [],
+	"files": [
+		"bin/release-it"
+	],
 	"bin": {
-		"release-it": "release-it.sh"
+		"release-it": "bin/release-it"
 	},
 	"scripts": {
-		"test": "tests/run.sh"
+		"prepack": "just build"
+	},
+	"devDependencies": {
+		"rust-just": "^1.59.0"
 	},
 	"devEngines": {
 		"runtime": {

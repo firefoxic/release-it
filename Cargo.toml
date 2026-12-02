@@ -1,0 +1,17 @@
+[package]
+name = "release-it"
+version = "7.0.1"
+edition = "2024"
+description = "Bump, stage, and release npm packages using pnpm"
+license = "MIT"
+
+[[bin]]
+name = "release-it"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+semver = "^1"
+similar = "^2"
+time = { version = "^0.3", features = ["local-offset", "formatting"] }
+toml_edit = "^0.23"

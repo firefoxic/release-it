@@ -4,7 +4,7 @@
 [![Changelog][changelog-image]][changelog-url]
 [![Test Status][test-image]][test-url]
 
-A powerful release script that automates the entire release process including updating the changelog, staging npm packages (using `pnpm`) and creating GitHub releases.
+A release tool that automates the entire release process including updating the changelog, staging npm packages (using `pnpm`) and creating GitHub releases. It is implemented in Rust and distributed as a Linux binary.
 
 ## Purpose
 
@@ -23,9 +23,7 @@ Releasing a new version of a package is a routine sequence of several steps
 	1. On the branch with a name starting with `release` (see below), just run:
 
 		```shell
-		pnpm dlx @firefoxic/release-it
-		# or
-		# pnx @firefoxic/release-it
+		pnx @firefoxic/release-it
 		```
 
 	2. If the machine has no npm session, the script runs `pnpm login` before it touches
@@ -36,7 +34,7 @@ Releasing a new version of a package is a routine sequence of several steps
 	To check what a release would do — which version it picks, how `CHANGELOG.md` would change, under which npm tag it would stage — without changing anything:
 
 	```shell
-	pnpm dlx @firefoxic/release-it --dry-run
+	pnx @firefoxic/release-it --dry-run
 	```
 
 Every release is uploaded to npm as a staged package, which is not publicly available until it is approved. After the script finishes, approve each staged version (for example, with `pnpm stage approve <stage-id>`); approval requires 2FA. The stage ID is shown in the staging output. For workspaces, approve each package separately. Staged package tags cannot be changed after staging.
@@ -45,8 +43,8 @@ The first release of a new package has to be staged locally because its tru
 
 ### Requirements
 
-- [**pnpm 12.14.0 or later**](https://pnpm.io/installation#on-posix-systems)
-- [Node.js](https://nodejs.org) (you can install it using [pnpm](https://pnpm.io/cli/runtime))
+- [**pnpm 12.18.0 or later**](https://pnpm.io/installation#on-posix-systems)
+- Linux x86_64 with glibc
 - Git repository with GitHub remote
 - [**GitHub CLI (gh)**](https://cli.github.com) for locally using
 
